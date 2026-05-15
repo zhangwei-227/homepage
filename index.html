@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="张微的互动式个人主页，展示肿瘤疫苗、适配体筛选、分子生物学和药物分析相关经历。"
+    />
+    <title>张微 | 科研助理 & 分子生物学实验</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="bio-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-aura" aria-hidden="true"></div>
+    <div class="progress-bar" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span>ZW</span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="#profile">简介</a>
+        <a href="#work">经历</a>
+        <a href="#skills">能力</a>
+        <a href="#outcomes">成果</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="profile">
+        <div class="hero-copy">
+          <p class="eyebrow">Biomedical Research · Aptamer Screening · Oncology Vaccine</p>
+          <h1>张微</h1>
+          <p class="hero-title">科研助理 / 分子生物学实验 / 药物分析</p>
+          <p class="hero-lede">
+            现居杭州，拥有从药物质量分析到细胞、动物、免疫学实验，再到适配体全流程筛选的复合型实验经验。
+            好奇求新、耐心负责，擅长把文献调研、实验执行、数据记录和项目协同串成稳定流程。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">查看经历</a>
+            <a class="button secondary" href="#contact">联系沟通</a>
+          </div>
+          <div class="metrics" aria-label="核心履历指标">
+            <article>
+              <strong>200+</strong>
+              <span>靶标适配体筛选</span>
+            </article>
+            <article>
+              <strong>科研</strong>
+              <span>细胞与免疫实验</span>
+            </article>
+            <article>
+              <strong>3</strong>
+              <span>论文与专利成果</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="portrait-panel" data-tilt>
+          <div class="portrait-ring" aria-hidden="true"></div>
+          <img src="zw.jpg" alt="张微头像" />
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="status-card">
+            <span class="status-dot"></span>
+            <div>
+              <strong>当前方向</strong>
+              <p>肿瘤疫苗 · PBMC 免疫检测 · 核酸适配体筛选</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section intro-band" aria-label="个人特质">
+        <div>
+          <span class="section-kicker">About</span>
+          <h2>把实验细节做扎实，把复杂流程做顺畅。</h2>
+        </div>
+        <p>
+          从 HPLC、理化分析、ELISA、细胞培养，到小鼠肿瘤模型、流式、ELISpot、SPR/BLI 和适配体筛选，
+          履历覆盖药品研发与科研平台的多个关键环节。既能独立推进实验，也能承担采购、报销、实验室运行和项目组织等协同事务。
+        </p>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-heading">
+          <span class="section-kicker">Timeline</span>
+          <h2>工作经历</h2>
+          <p>聚焦杭州医学所科研助理经历。</p>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="timeline-tabs" role="tablist" aria-label="工作经历时间轴">
+            <button class="timeline-tab active" type="button" role="tab" aria-selected="true" data-job="0">
+              <span>2022.11 至今</span>
+              中国科学院杭州医学研究所
+            </button>
+          </div>
+
+          <article class="job-card" id="job-card" aria-live="polite">
+            <div class="job-meta">
+              <span id="job-date">2022.11 至今</span>
+              <span id="job-field">肿瘤疫苗</span>
+            </div>
+            <h3 id="job-title">中国科学院杭州医学研究所 · 科研助理</h3>
+            <p id="job-summary">
+              负责细胞、动物、免疫检测和适配体筛选相关实验，并承担实验室运行、采购、报销和项目组织工作。
+            </p>
+            <ul id="job-points">
+              <li>开展原代细胞提取、培养、建库、冻存、复苏和给药处理。</li>
+              <li>通过流式检测细胞表面蛋白变化，通过 ELISpot 检测 INF-r 相关免疫反应。</li>
+              <li>建立小鼠肿瘤模型，结合小鼠成像和游标卡尺监测肿瘤大小，评估疫苗抗肿瘤效果。</li>
+              <li>完成基于磁珠的适配体筛选全流程，累计 200 余靶标，并持续优化筛选方法。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading">
+          <span class="section-kicker">Toolkit</span>
+          <h2>能力矩阵</h2>
+          <p>切换分类，快速查看实验与协作能力。</p>
+        </div>
+        <div class="skill-filter" aria-label="能力分类">
+          <button class="filter-btn active" type="button" data-filter="all">全部</button>
+          <button class="filter-btn" type="button" data-filter="cell">细胞与免疫</button>
+          <button class="filter-btn" type="button" data-filter="aptamer">适配体</button>
+          <button class="filter-btn" type="button" data-filter="analysis">分析检测</button>
+          <button class="filter-btn" type="button" data-filter="ops">实验室管理</button>
+        </div>
+        <div class="skill-grid">
+          <button class="skill-chip" type="button" data-category="cell">原代细胞提取</button>
+          <button class="skill-chip" type="button" data-category="cell">细胞培养 / 建库 / 复苏</button>
+          <button class="skill-chip" type="button" data-category="cell">流式检测</button>
+          <button class="skill-chip" type="button" data-category="cell">ELISpot</button>
+          <button class="skill-chip" type="button" data-category="cell">PBMC 免疫检测开发</button>
+          <button class="skill-chip" type="button" data-category="cell">小鼠肿瘤模型</button>
+          <button class="skill-chip" type="button" data-category="aptamer">蛋白磁珠 / 孔板偶联</button>
+          <button class="skill-chip" type="button" data-category="aptamer">正筛与反筛</button>
+          <button class="skill-chip" type="button" data-category="aptamer">qPCR 质控</button>
+          <button class="skill-chip" type="button" data-category="aptamer">PCR 扩增</button>
+          <button class="skill-chip" type="button" data-category="aptamer">单链制备</button>
+          <button class="skill-chip" type="button" data-category="aptamer">SPR / BLI 亲和力表征</button>
+          <button class="skill-chip" type="button" data-category="analysis">HPLC</button>
+          <button class="skill-chip" type="button" data-category="analysis">UV / IR</button>
+          <button class="skill-chip" type="button" data-category="analysis">ELISA 残留检测</button>
+          <button class="skill-chip" type="button" data-category="analysis">生物学活性检测</button>
+          <button class="skill-chip" type="button" data-category="analysis">方法转移 / 确认 / 验证</button>
+          <button class="skill-chip" type="button" data-category="analysis">稳定性研究</button>
+          <button class="skill-chip" type="button" data-category="ops">采购验收与出入库</button>
+          <button class="skill-chip" type="button" data-category="ops">财务报销</button>
+          <button class="skill-chip" type="button" data-category="ops">公共仪器规范</button>
+          <button class="skill-chip" type="button" data-category="ops">项目活动组织</button>
+        </div>
+      </section>
+
+      <section class="section" id="outcomes">
+        <div class="section-heading">
+          <span class="section-kicker">Outcomes</span>
+          <h2>成果与资质</h2>
+          <p>科研成果集中展示。</p>
+        </div>
+        <div class="outcome-grid">
+          <article class="outcome-card featured">
+            <span>论文</span>
+            <h3>AptaDiff</h3>
+            <p>
+              de novo design and optimization of aptamers based on diffusion models，
+              发表于 Briefings in Bioinformatics，张微为作者之一。
+            </p>
+          </article>
+          <article class="outcome-card">
+            <span>专利</span>
+            <h3>LDHA 蛋白核酸适配体</h3>
+            <p>一种结合 LDHA 蛋白的核酸适配体、应用及其筛选方法。</p>
+          </article>
+          <article class="outcome-card">
+            <span>专利</span>
+            <h3>抗菌九肽应用</h3>
+            <p>一种抗菌九肽及其应用，参与成果产出。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <span class="section-kicker">Contact</span>
+          <h2>欢迎联系</h2>
+          <p>
+            适合围绕肿瘤疫苗、免疫检测、适配体筛选、分子生物学实验平台和药物分析质量研究展开合作沟通。
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="contact-link" href="mailto:1031688820@qq.com">
+            <span>Email</span>
+            1031688820@qq.com
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> 张微. Built for GitHub Pages.</p>
+      <a href="#top">回到顶部</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
